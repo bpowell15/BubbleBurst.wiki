@@ -31,20 +31,20 @@
 
 
 ### TimeLine
-WK10D3
-  create board
-  create grid with odd rows shifted
-  create bubble
-  populate board with bubbles
-  create a "shot direction indicator"
-  follow mouse with shooter
-WK10D4  
-  make bubble shoot
-  make bubble bounce
-  add bubble to grid if it hits
-    top or other bubble
-WK10D5    
-  find clusters
-  detect clusters that may now be  detached
-  Add row of bubbles to top after x amount of turns
-  Check for GameOver
+**WK10D3** <br>
+  create board <br>
+  create grid with odd rows shifted <br>
+  create bubble <br>
+  populate board with bubbles <br>
+  create a "shot direction indicator" <br>
+  follow mouse with shooter <br>
+**WK10D4** <br>
+  make bubble shoot <br>
+  make bubble bounce <br>
+  add bubble to grid if it hits <br>
+    top or other bubble <br>
+**WK10D5** <br>    
+  find clusters <br>
+  detect clusters that may now be  detached <br>
+  Add row of bubbles to top after x amount of turns <br>
+  Check for GameOver <br>
