@@ -43,7 +43,7 @@
   make bubble bounce <br>
   add bubble to grid if it hits <br>
     top or other bubble <br>
-**WK10D5** <br>    
+**WK10D5**   
   find clusters <br>
   detect clusters that may now be  detached <br>
   Add row of bubbles to top after x amount of turns <br>
